@@ -3,7 +3,6 @@
  * @brief Casos de teste do sistema de loja
  *
  * @details Testes dos requisitos RF0001 a RF0008 usando MinUnit
- * @author Leonardo P. de Souza
  * @date 2026
  * @version 0.0.1
  */
@@ -55,7 +54,7 @@ MU_TEST(teste_busca){
 		"Erro no local estoque"
 	);
 	mu_assert(
-		strcmp(local_produto(0, 0), "Produto indispon√≠vel")==0,
+		strcmp(local_produto(0, 0), "Produto indisponÌvel")==0,
 		"Erro no produto indisponivel"
 	);
 }
@@ -70,7 +69,7 @@ MU_TEST(teste_fornecedor){
 		"Erro no cadastro do fornecedor"
 	);
 	mu_assert(
-		strcmp(cadastrar_fornecedor("01010101010101", "01010101010101"), "CNPJ j√° cadastrado.")==0,
+		strcmp(cadastrar_fornecedor("01010101010101", "01010101010101"), "CNPJ j· cadastrado.")==0,
 		"CNPJ repetido foi aceito"
 	);
 }
@@ -96,11 +95,11 @@ MU_TEST(teste_nota_entrada){
 const char *relatorio_vendas( int inicio, int fim );
 MU_TEST(teste_relatorio_vendas){
 	mu_assert(
-		strcmp(relatorio_vendas(20261101, 20261130), "Relat√≥rio gerado")==0,
+		strcmp(relatorio_vendas(20261101, 20261130), "RelatÛrio gerado")==0,
 		"Erro no relatorio"
 	);
 	mu_assert(
-		strcmp(relatorio_vendas(20261130, 20261101), "Per√≠odo inv√°lido")==0,
+		strcmp(relatorio_vendas(20261130, 20261101), "PerÌodo inv·lido")==0,
 		"Periodo errado foi aceito"
 	);
 }
@@ -140,7 +139,7 @@ MU_TEST(teste_relatorio_estoque){
 }
 
 /**
- * @brief Fun√ß√£o de execu√ß√£o dos testes
+ * @brief FunÁ„o de execuÁ„o dos testes
  */
 MU_TEST_SUITE(teste_suite){
 	MU_RUN_TEST(teste_cadastro);
@@ -154,10 +153,11 @@ MU_TEST_SUITE(teste_suite){
 }
 
 /**
- * @brief Execu√ß√£o dos testes
+ * @brief ExecuÁ„o dos testes
  */
 int main(){
 	MU_RUN_SUITE(teste_suite);
 	MU_REPORT();
 	return MU_EXIT_CODE;
 }
+
