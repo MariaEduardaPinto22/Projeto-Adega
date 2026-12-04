@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="17ka7_0otvnGGFZy9JVb" name="Página-1">
+    <mxGraphModel dx="1412" dy="978" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-1" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="" vertex="1">
+          <mxGeometry height="560" width="620" x="110" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-7" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-8" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Verificar o lote" vertex="1">
+          <mxGeometry relative="1" x="-0.3318" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-11" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="135" y="130" />
+              <mxPoint x="500" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-12" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Verificar validade" vertex="1">
+          <mxGeometry relative="1" x="-0.105" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-19" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-26" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Gerar relatório" vertex="1">
+          <mxGeometry relative="1" x="0.3879" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Funcionário" vertex="1">
+          <mxGeometry height="50" width="100" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-13" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-5" value="Verificar o lote">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-4" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Produtos" vertex="1">
+          <mxGeometry height="30" width="100" x="10" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-10" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-24" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Lote" vertex="1">
+          <mxGeometry relative="1" x="-0.14" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-5" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Verificar o lote do produto" vertex="1">
+          <mxGeometry height="50" width="130" x="220" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Relatório de validade de produtos" vertex="1">
+          <mxGeometry height="30" width="140" x="610" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-17" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-25" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Lote + Validade" vertex="1">
+          <mxGeometry relative="1" x="-0.26" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-9" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Verificar a validade do lote" vertex="1">
+          <mxGeometry height="50" width="100" x="450" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-15" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Relatórios" vertex="1">
+          <mxGeometry height="30" width="100" x="700" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-21" edge="1" parent="1" source="RMaP8nj0sqW3WTnIFuvk-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;" target="RMaP8nj0sqW3WTnIFuvk-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-22" connectable="0" parent="RMaP8nj0sqW3WTnIFuvk-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Relatório Final" vertex="1">
+          <mxGeometry relative="1" x="-0.1067" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-16" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Gerar relatório" vertex="1">
+          <mxGeometry height="50" width="130" x="420" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="RMaP8nj0sqW3WTnIFuvk-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Relatório Final = Lote + Validade + Relatório" vertex="1">
+          <mxGeometry height="70" width="150" x="580" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
