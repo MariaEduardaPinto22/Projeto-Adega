@@ -1,0 +1,114 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Página-1" id="hDp0puxOKAdqyTHsOlyG">
+    <mxGraphModel dx="1106" dy="1830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="490" width="490" x="180" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-21" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="fQw3KFS7QVAuiouH3paQ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-35" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="-90" />
+              <mxPoint x="379" y="-90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-40" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Caixa&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-12" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="fQw3KFS7QVAuiouH3paQ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-4" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Inserção do número da nota fiscal" vertex="1">
+          <mxGeometry height="130" width="130" x="250" y="-240" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Registro de nota fiscal de entrada" vertex="1">
+          <mxGeometry height="60" width="125" x="365" y="-340" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-13" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="fQw3KFS7QVAuiouH3paQ-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-7" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Busca por nota na Sefaz" vertex="1">
+          <mxGeometry height="130" width="130" x="470" y="-240" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-14" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-8" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Baixar XML" vertex="1">
+          <mxGeometry height="130" width="130" x="540" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-15" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-9" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Registrar itens presentes na nota" vertex="1">
+          <mxGeometry height="130" width="130" x="360" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-18" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-10" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Atualizar estoque" vertex="1">
+          <mxGeometry height="100" width="100" x="375" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-16" edge="1" parent="1" source="fQw3KFS7QVAuiouH3paQ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="fQw3KFS7QVAuiouH3paQ-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-11" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Realizar conversões de quantidade" vertex="1">
+          <mxGeometry height="130" width="130" x="180" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-17" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Produtos" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Número" vertex="1">
+          <mxGeometry height="30" width="60" x="395" y="-210" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Produtos" vertex="1">
+          <mxGeometry height="30" width="60" x="305" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NFe" vertex="1">
+          <mxGeometry height="30" width="60" x="575" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Itens" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Quantidade + Produtos&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="290" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Quantidade + Produtos" vertex="1">
+          <mxGeometry height="30" width="60" x="215" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Número = Número da nota recebida" vertex="1">
+          <mxGeometry height="20" width="210" x="680" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NFe = Nota Fiscal eletrônica, como presente no sistema da Sefaz" vertex="1">
+          <mxGeometry height="30" width="370" x="680" y="-90" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;spacing=1;" value="Itens = Itens presentes na nota, baixados pelo XML" vertex="1">
+          <mxGeometry height="30" width="280" x="687" y="-69" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Produtos = Itens já cadastrados no sistema, com a quantidade dada pela nota (fardos, caixas, etc.)" vertex="1">
+          <mxGeometry height="30" width="430" x="683" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Quantidade = Conversão de quantidade de fardos ou caixas em unidade de produtos (Ex: 1 fardo de refrigerante em lata = 12 latas)&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="390" x="687" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Determinar quais itens representam quais produtos" vertex="1">
+          <mxGeometry height="60" width="116" x="70" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Determinar quantas unidades estão presentes na nota" vertex="1">
+          <mxGeometry height="30" width="60" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="fQw3KFS7QVAuiouH3paQ-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Número da nota" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="-250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
